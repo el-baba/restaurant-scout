@@ -1,0 +1,7 @@
+langgraph
+langchain-core
+langchain-openai
+langchain-community
+httpx
+python-dotenv
+tavily-python
